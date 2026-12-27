@@ -1578,6 +1578,155 @@ p {
   color: var(--ink-muted);
 }
 
+/* Table Booking / Enquiry Form */
+.booking-form {
+  margin-top: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule);
+}
+
+.booking-form__row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 560px) {
+  .booking-form__row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .booking-form__row--3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.booking-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.booking-field__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--brass);
+}
+
+.booking-field__input {
+  width: 100%;
+  padding: 0.72rem 0.85rem;
+  border: 1px solid var(--rule-strong);
+  background-color: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+  border-radius: 0;
+  transition: border-color var(--t-fast) ease, box-shadow var(--t-fast) ease;
+}
+
+.booking-field__input::placeholder {
+  color: var(--ink-muted);
+  opacity: 0.8;
+}
+
+.booking-field__input:focus {
+  outline: none;
+  border-color: var(--brass);
+  box-shadow: 0 0 0 2px var(--brass-tint);
+}
+
+.booking-form__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 0.35rem;
+}
+
+/* Booking Confirmation State */
+.booking-confirm {
+  margin-top: 1.75rem;
+  padding: 1.75rem;
+  background-color: var(--surface);
+  border: 1px solid var(--rule-brass);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.booking-confirm__head {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--olive);
+}
+
+.booking-confirm__text {
+  font-size: 0.92rem;
+  line-height: 1.68;
+  color: var(--ink-mid);
+}
+
+.booking-confirm__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.booking-confirm__reset {
+  align-self: flex-start;
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.booking-confirm__reset:hover {
+  color: var(--ink);
+}
+
+/* Slim Visit Meta Strip below Booking Form */
+.visit__meta-strip {
+  margin-top: 1.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--rule);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem 2.5rem;
+}
+
+.visit-mini {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.visit-mini__val {
+  font-size: 0.92rem;
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.visit-mini__link:hover {
+  color: var(--brass);
+}
+
 /* Pure CSS Architectural Coordinate Card */
 .map-card {
   position: relative;
